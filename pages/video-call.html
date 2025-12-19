@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SafeTeen Video Consultation - Private video calls with health counselors">
+    <title>Video Consultation - SafeTeen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">💜</div>
+                <span>SafeTeen</span>
+            </a>
+            <div class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Video Call Section -->
+    <section class="section" style="padding-top: 100px;">
+        <div class="container">
+            <!-- Header -->
+            <div style="text-align: center; margin-bottom: var(--space-xl);">
+                <a href="dashboard.html" class="btn btn-sm btn-secondary" style="margin-bottom: var(--space-sm);">← Back
+                    to Dashboard</a>
+                <h1>Video <span class="text-gradient">Consultation</span></h1>
+                <p class="text-muted">Connect with health counselors via video with privacy filters</p>
+            </div>
+
+            <!-- Privacy Notice -->
+            <div class="alert alert-success" style="max-width: 900px; margin: 0 auto var(--space-lg);">
+                <span>🔒</span>
+                <span><strong>Privacy Protected:</strong> Use our face modification and filters to protect your
+                    identity. Your privacy is our priority.</span>
+            </div>
+
+            <!-- Video Container -->
+            <div class="video-container" id="video-container">
+                <!-- Timer -->
+                <div class="video-timer">
+                    <span id="call-timer">00:00</span>
+                </div>
+
+                <!-- Placeholder before call starts -->
+                <div id="video-placeholder"
+                    style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; background: var(--bg-secondary);">
+                    <div style="font-size: 80px; margin-bottom: var(--space-md);">🎥</div>
+                    <h3>Ready to Start Your Consultation</h3>
+                    <p class="text-muted" style="margin-bottom: var(--space-lg);">Click the button below to start your
+                        anonymous video call</p>
+                    <button id="start-call-btn" class="btn btn-primary btn-lg">
+                        Start Video Call
+                    </button>
+                </div>
+
+                <!-- Video Feed -->
+                <video id="video-feed" class="video-feed" autoplay playsinline style="display: none;"></video>
+
+                <!-- Video Controls (shown during call) -->
+                <div class="video-controls" style="display: none;">
+                    <button id="mute-btn" class="btn btn-icon btn-secondary" title="Toggle Microphone"
+                        onclick="toggleMute()">🎤</button>
+                    <button id="camera-btn" class="btn btn-icon btn-secondary" title="Toggle Camera"
+                        onclick="toggleCamera()">📷</button>
+                    <button id="end-call-btn" class="btn btn-icon btn-danger" title="End Call">📞</button>
+                </div>
+            </div>
+
+            <!-- Control Panel -->
+            <div class="card" style="max-width: 900px; margin: var(--space-lg) auto;">
+                <h5 style="margin-bottom: var(--space-md);">Privacy Mode</h5>
+                <div
+                    style="display: flex; align-items: center; justify-content: space-between; padding: var(--space-sm); background: var(--bg-glass); border-radius: var(--border-radius-sm);">
+                    <span>Face Blur (Hide Identity)</span>
+                    <label class="toggle-switch"
+                        style="position: relative; display: inline-block; width: 50px; height: 28px;">
+                        <input type="checkbox" id="face-blur-toggle" style="opacity: 0; width: 0; height: 0;">
+                        <span
+                            style="position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: var(--bg-card-hover); transition: .4s; border-radius: 28px;"></span>
+                    </label>
+                </div>
+                <p class="text-muted" style="font-size: var(--font-size-sm); margin-top: var(--space-sm);">
+                    Enable to blur your face for complete anonymity
+                </p>
+            </div>
+
+            <!-- Visual Filters Panel -->
+            <div class="filter-panel" style="max-width: 900px; margin: 0 auto;">
+                <h5 style="margin-bottom: var(--space-sm);">Visual Filters</h5>
+                <p class="text-muted" style="font-size: var(--font-size-sm); margin-bottom: var(--space-md);">Apply
+                    filters to your video feed</p>
+                <div class="filter-options">
+                    <button class="filter-btn active" data-filter="none">None</button>
+                    <button class="filter-btn" data-filter="glow">Glow</button>
+                    <button class="filter-btn" data-filter="sunset">Sunset</button>
+                    <button class="filter-btn" data-filter="cool">Cool</button>
+                    <button class="filter-btn" data-filter="soft">Soft</button>
+                    <button class="filter-btn" data-filter="love">Love</button>
+                </div>
+            </div>
+
+            <!-- Voice Modifiers Panel -->
+            <div class="voice-panel" style="max-width: 900px; margin: var(--space-lg) auto 0;">
+                <h5 style="margin-bottom: var(--space-sm);">Voice Modifiers</h5>
+                <p class="text-muted" style="font-size: var(--font-size-sm); margin-bottom: var(--space-md);">Modify
+                    your voice for additional privacy (demo)</p>
+                <div class="voice-options">
+                    <button class="voice-btn active" data-voice="normal">Normal</button>
+                    <button class="voice-btn" data-voice="pitched-up">Pitched Up</button>
+                    <button class="voice-btn" data-voice="pitched-down">Pitched Down</button>
+                    <button class="voice-btn" data-voice="echo">Echo</button>
+                </div>
+            </div>
+
+            <!-- Information Cards -->
+            <div class="features-grid" style="max-width: 900px; margin: var(--space-xl) auto 0;">
+                <div class="card" style="text-align: center;">
+                    <div style="font-size: 40px; margin-bottom: var(--space-sm);">🔐</div>
+                    <h6>End-to-End Privacy</h6>
+                    <p class="text-muted" style="font-size: var(--font-size-sm);">Your video is not recorded or stored
+                    </p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div style="font-size: 40px; margin-bottom: var(--space-sm);">🏥</div>
+                    <h6>Trained Counselors</h6>
+                    <p class="text-muted" style="font-size: var(--font-size-sm);">Connect with certified health
+                        professionals</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div style="font-size: 40px; margin-bottom: var(--space-sm);">🎭</div>
+                    <h6>Identity Protection</h6>
+                    <p class="text-muted" style="font-size: var(--font-size-sm);">Use filters to protect your identity
+                    </p>
+                </div>
+            </div>
+
+            <!-- Disclaimer -->
+            <div class="disclaimer-banner" style="max-width: 900px; margin: var(--space-xl) auto 0;">
+                <span class="icon">ℹ️</span>
+                <div>
+                    <strong>Demo Mode</strong>
+                    <p>This is a demonstration of the video call feature. In the full version, you would be connected
+                        with certified health counselors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none; margin-top: 0; padding-top: 0;">
+                <p>© 2024 SafeTeen. Video consultations are confidential and private.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <style>
+        /* Toggle Switch Styles */
+        .toggle-switch input:checked+span {
+            background-color: var(--accent-primary);
+        }
+
+        .toggle-switch span::before {
+            content: "";
+            position: absolute;
+            height: 20px;
+            width: 20px;
+            left: 4px;
+            bottom: 4px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
+        }
+
+        .toggle-switch input:checked+span::before {
+            transform: translateX(22px);
+        }
+
+        /* Muted/Off button styles */
+        .btn-muted {
+            background: rgba(239, 68, 68, 0.2) !important;
+            border-color: var(--accent-red) !important;
+        }
+    </style>
+</body>
+
+</html>

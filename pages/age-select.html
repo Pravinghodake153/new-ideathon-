@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Select your age group for age-appropriate content on SafeTeen">
+    <title>Age Selection - SafeTeen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">💜</div>
+                <span>SafeTeen</span>
+            </a>
+            <div class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Age Selection -->
+    <section class="section" style="min-height: 100vh; display: flex; align-items: center; padding-top: 100px;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: var(--space-xl);">
+                <span class="hero-badge">👶 Step 2 of 2</span>
+                <h1 style="margin-top: var(--space-md);">Select Your <span class="text-gradient">Age Group</span></h1>
+                <p class="text-muted" style="max-width: 600px; margin: var(--space-sm) auto;">
+                    Content is adjusted to ensure safety and appropriateness for your age.
+                </p>
+            </div>
+
+            <!-- Age Cards -->
+            <div class="age-grid">
+                <div class="card age-card" data-age="10-13">
+                    <div class="age-emoji">🧒</div>
+                    <div class="age-range">10 – 13</div>
+                    <p class="text-muted" style="margin-top: var(--space-sm);">Pre-teen</p>
+                    <p style="font-size: var(--font-size-sm); color: var(--text-muted); margin-top: var(--space-sm);">
+                        Basic puberty education and body awareness
+                    </p>
+                </div>
+
+                <div class="card age-card" data-age="14-17">
+                    <div class="age-emoji">🧑</div>
+                    <div class="age-range">14 – 17</div>
+                    <p class="text-muted" style="margin-top: var(--space-sm);">Teen</p>
+                    <p style="font-size: var(--font-size-sm); color: var(--text-muted); margin-top: var(--space-sm);">
+                        Comprehensive health education and emotional support
+                    </p>
+                </div>
+
+                <div class="card age-card" data-age="18+">
+                    <div class="age-emoji">🧑‍🎓</div>
+                    <div class="age-range">18+</div>
+                    <p class="text-muted" style="margin-top: var(--space-sm);">Young Adult</p>
+                    <p style="font-size: var(--font-size-sm); color: var(--text-muted); margin-top: var(--space-sm);">
+                        Full access to all educational content
+                    </p>
+                </div>
+            </div>
+
+            <!-- Continue Button -->
+            <div style="text-align: center; margin-top: var(--space-xl);">
+                <button id="age-continue-btn" class="btn btn-secondary btn-lg" disabled>
+                    Continue to Dashboard →
+                </button>
+            </div>
+
+            <!-- Privacy Note -->
+            <div class="disclaimer-banner" style="max-width: 600px; margin: var(--space-xl) auto 0;">
+                <span class="icon">🔒</span>
+                <div>
+                    <strong>Privacy Note</strong>
+                    <p style="margin: 0;">
+                        Your age selection is stored securely and anonymously.
+                        No personal data is collected or shared.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

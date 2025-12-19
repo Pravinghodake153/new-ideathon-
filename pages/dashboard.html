@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SafeTeen Dashboard - Access all health awareness features">
+    <title>Dashboard - SafeTeen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">💜</div>
+                <span>SafeTeen</span>
+            </a>
+            <div class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="dashboard.html" class="active">Dashboard</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Dashboard Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Your <span class="text-gradient">Dashboard</span></h1>
+            <p>Access all SafeTeen features from one place. Everything is anonymous and safe.</p>
+        </div>
+    </header>
+
+    <!-- Main Dashboard -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <!-- Disclaimer Banner -->
+            <div class="disclaimer-banner">
+                <span class="icon">⚠️</span>
+                <div>
+                    <strong>Important Reminder</strong>
+                    <p>This platform provides educational awareness only, not medical diagnosis. If you're experiencing
+                        a health emergency, please seek professional help immediately.</p>
+                </div>
+            </div>
+
+            <!-- Dashboard Grid -->
+            <div class="dashboard-grid">
+                <!-- Symptom Awareness Chatbot -->
+                <div class="card dashboard-card">
+                    <span class="card-badge"
+                        style="background: rgba(139, 92, 246, 0.2); color: var(--accent-primary);">AI Powered</span>
+                    <div class="card-icon purple">🤖</div>
+                    <h4 class="card-title">Symptom Awareness Chatbot</h4>
+                    <p class="card-text">Get guided health awareness through interactive conversations. Understand your
+                        body better.</p>
+                    <a href="chatbot.html" class="card-link">Start Conversation →</a>
+                </div>
+
+                <!-- Anonymous Q&A -->
+                <div class="card dashboard-card">
+                    <span class="card-badge new">Community</span>
+                    <div class="card-icon cyan">🗨️</div>
+                    <h4 class="card-title">Anonymous Q&A</h4>
+                    <p class="card-text">Ask questions and get answers from our community. All questions are anonymous.
+                    </p>
+                    <a href="qna.html" class="card-link">Browse Questions →</a>
+                </div>
+
+                <!-- Myth vs Fact -->
+                <div class="card dashboard-card">
+                    <div class="card-icon pink">❌✅</div>
+                    <h4 class="card-title">Myth vs Fact</h4>
+                    <p class="card-text">Bust common myths with science-backed facts. Interactive cards to learn the
+                        truth.</p>
+                    <a href="myths.html" class="card-link">Explore Myths →</a>
+                </div>
+
+                <!-- AI Weekly Insights -->
+                <div class="card dashboard-card">
+                    <span class="card-badge new">New</span>
+                    <div class="card-icon green">🧠</div>
+                    <h4 class="card-title">AI Weekly Insights</h4>
+                    <p class="card-text">Discover common concerns and trending health topics this week.</p>
+                    <a href="insights.html" class="card-link">View Insights →</a>
+                </div>
+
+                <!-- Live Video Call -->
+                <div class="card dashboard-card">
+                    <span class="card-badge live">🔴 Live</span>
+                    <div class="card-icon" style="background: rgba(239, 68, 68, 0.2);">🎥</div>
+                    <h4 class="card-title">Video Consultation</h4>
+                    <p class="card-text">Connect with counselors via video with privacy filters to protect your
+                        identity.</p>
+                    <a href="video-call.html" class="card-link">Start Call →</a>
+                </div>
+
+                <!-- Emergency Help -->
+                <div class="card dashboard-card">
+                    <div class="card-icon red">🚑</div>
+                    <h4 class="card-title">Emergency Help</h4>
+                    <p class="card-text">Access helpline numbers, trusted resources, and immediate help when needed.</p>
+                    <a href="emergency.html" class="card-link">Get Help →</a>
+                </div>
+
+                <!-- Institution Mode -->
+                <div class="card dashboard-card">
+                    <div class="card-icon orange">🏫</div>
+                    <h4 class="card-title">Institution Mode</h4>
+                    <p class="card-text">For schools, colleges, NGOs, and awareness programs. Shared access options.</p>
+                    <a href="institution.html" class="card-link">Learn More →</a>
+                </div>
+            </div>
+
+            <!-- Safety Reminder -->
+            <div class="card"
+                style="margin-top: var(--space-xl); text-align: center; border-color: var(--accent-pink);">
+                <h4 style="color: var(--accent-pink); margin-bottom: var(--space-sm);">💜 Your Safety Matters</h4>
+                <p class="text-muted" style="max-width: 600px; margin: 0 auto;">
+                    This platform provides educational awareness only, not medical diagnosis.
+                    If you're experiencing a health emergency, please seek professional help immediately.
+                </p>
+                <a href="emergency.html" class="btn btn-outline" style="margin-top: var(--space-md);">
+                    Emergency Resources
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo">
+                        <div class="logo-icon">💜</div>
+                        <span>SafeTeen</span>
+                    </a>
+                    <p>Safe & anonymous health awareness for teens.</p>
+                </div>
+                <div>
+                    <h6 class="footer-title">Features</h6>
+                    <div class="footer-links">
+                        <a href="chatbot.html">Chatbot</a>
+                        <a href="qna.html">Q&A Forum</a>
+                        <a href="myths.html">Myth vs Fact</a>
+                    </div>
+                </div>
+                <div>
+                    <h6 class="footer-title">Resources</h6>
+                    <div class="footer-links">
+                        <a href="emergency.html">Emergency Help</a>
+                        <a href="institution.html">For Institutions</a>
+                        <a href="about.html">About Us</a>
+                    </div>
+                </div>
+                <div>
+                    <h6 class="footer-title">Legal</h6>
+                    <div class="footer-links">
+                        <a href="privacy.html">Privacy Policy</a>
+                        <a href="terms.html">Terms of Use</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 SafeTeen. For educational purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

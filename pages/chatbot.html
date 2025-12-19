@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SafeTeen Symptom Awareness Chatbot - Interactive health education">
+    <title>Chatbot - SafeTeen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">💜</div>
+                <span>SafeTeen</span>
+            </a>
+            <div class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Chatbot Interface -->
+    <section class="section" style="padding-top: 100px; min-height: 100vh;">
+        <div class="container">
+            <!-- Header -->
+            <div style="text-align: center; margin-bottom: var(--space-lg);">
+                <div
+                    style="display: inline-flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm);">
+                    <a href="dashboard.html" class="btn btn-sm btn-secondary">← Back to Dashboard</a>
+                </div>
+                <h1>Symptom <span class="text-gradient">Awareness</span> Chatbot</h1>
+                <p class="text-muted">Get guided health awareness through interactive conversations</p>
+            </div>
+
+            <!-- Mode Toggle -->
+            <div class="card" style="max-width: 800px; margin: 0 auto var(--space-lg); padding: var(--space-md);">
+                <div
+                    style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--space-md);">
+                    <div>
+                        <h5 style="margin-bottom: var(--space-xs);">Chat Mode</h5>
+                        <p class="text-muted" style="font-size: var(--font-size-sm); margin: 0;">Switch between
+                            AI-powered and guided chat</p>
+                    </div>
+                    <div class="mode-toggle-container" style="display: flex; gap: var(--space-sm);">
+                        <button id="manual-mode-btn" class="btn btn-sm btn-primary" onclick="setChatMode('manual')">
+                            📋 Guided Mode
+                        </button>
+                        <button id="ai-mode-btn" class="btn btn-sm btn-secondary" onclick="setChatMode('ai')">
+                            🤖 AI Mode
+                        </button>
+                    </div>
+                </div>
+                <div id="mode-description" class="text-muted"
+                    style="font-size: var(--font-size-sm); margin-top: var(--space-sm); padding: var(--space-sm); background: var(--bg-glass); border-radius: var(--border-radius-sm);">
+                    <strong>Guided Mode:</strong> Click options to navigate through health topics step by step.
+                </div>
+            </div>
+
+            <!-- Disclaimer -->
+            <div class="alert alert-warning" style="max-width: 800px; margin: 0 auto var(--space-lg);">
+                <span>⚠️</span>
+                <span><strong>Disclaimer:</strong> This tool provides awareness, not medical diagnosis. Always consult a
+                    healthcare professional for medical concerns.</span>
+            </div>
+
+            <!-- Chat Container -->
+            <div class="card" style="max-width: 800px; margin: 0 auto; padding: 0; overflow: hidden;">
+                <!-- Chat Header -->
+                <div id="chat-header"
+                    style="background: var(--gradient-primary); padding: var(--space-md); display: flex; align-items: center; gap: var(--space-sm);">
+                    <div
+                        style="width: 50px; height: 50px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px;">
+                        🤖
+                    </div>
+                    <div>
+                        <h4 style="margin: 0;" id="assistant-name">SafeTeen Assistant</h4>
+                        <p style="margin: 0; opacity: 0.9; font-size: var(--font-size-sm);" id="assistant-status">🟢
+                            Guided Mode • Click options below</p>
+                    </div>
+                </div>
+
+                <!-- Chat Messages -->
+                <div id="chat-messages" class="chat-messages" style="height: 400px; background: var(--bg-secondary);">
+                    <!-- Messages will be added by JavaScript -->
+                </div>
+
+                <!-- Chat Input -->
+                <div class="chat-input-container">
+                    <input type="text" id="chat-input" class="form-input"
+                        placeholder="Type a message or click an option above..." style="flex: 1;">
+                    <button class="btn btn-primary btn-icon" id="chat-send" onclick="sendChatMessage()">
+                        ➤
+                    </button>
+                </div>
+            </div>
+
+            <!-- Info Cards -->
+            <div class="features-grid" style="max-width: 800px; margin: var(--space-xl) auto 0;">
+                <div class="card" style="text-align: center; padding: var(--space-md);">
+                    <div style="font-size: 32px; margin-bottom: var(--space-xs);">🔒</div>
+                    <h6>100% Anonymous</h6>
+                    <p class="text-muted" style="font-size: var(--font-size-sm);">No data is stored or tracked</p>
+                </div>
+                <div class="card" style="text-align: center; padding: var(--space-md);">
+                    <div style="font-size: 32px; margin-bottom: var(--space-xs);">📚</div>
+                    <h6>Educational Only</h6>
+                    <p class="text-muted" style="font-size: var(--font-size-sm);">Awareness, not diagnosis</p>
+                </div>
+                <div class="card" style="text-align: center; padding: var(--space-md);">
+                    <div style="font-size: 32px; margin-bottom: var(--space-xs);">💜</div>
+                    <h6>No Judgment</h6>
+                    <p class="text-muted" style="font-size: var(--font-size-sm);">Safe space to learn</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none; margin-top: 0; padding-top: 0;">
+                <p>© 2024 SafeTeen. For educational purposes only. <a href="emergency.html"
+                        style="color: var(--accent-primary);">Need help?</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/chat.js"></script>
+</body>
+
+</html>

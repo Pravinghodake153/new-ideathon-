@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact SafeTeen - Feedback and suggestions">
+    <title>Contact Us - SafeTeen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">💜</div>
+                <span>SafeTeen</span>
+            </a>
+            <div class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="active">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="section" style="padding-top: 100px;">
+        <div class="container">
+            <!-- Header -->
+            <div style="text-align: center; margin-bottom: var(--space-xl);">
+                <h1>Contact <span class="text-gradient">Us</span></h1>
+                <p class="text-muted" style="max-width: 600px; margin: var(--space-sm) auto;">
+                    We'd love to hear from you! Share your feedback, suggestions, or report any issues.
+                </p>
+            </div>
+
+            <!-- Main Grid -->
+            <div class="grid grid-2" style="gap: var(--space-xl); max-width: 1000px; margin: 0 auto;">
+
+                <!-- Contact Form -->
+                <div class="card" style="padding: var(--space-xl);">
+                    <h4 style="margin-bottom: var(--space-lg);">📬 Send Us a Message</h4>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label class="form-label">What's this about?</label>
+                            <select class="form-select">
+                                <option value="">Select a topic...</option>
+                                <option value="feedback">General Feedback</option>
+                                <option value="suggestion">Feature Suggestion</option>
+                                <option value="bug">Report an Issue</option>
+                                <option value="partnership">Partnership Inquiry</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Your Message</label>
+                            <textarea class="form-textarea" placeholder="Share your thoughts... (anonymous)" rows="5"
+                                required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email (Optional)</label>
+                            <input type="email" class="form-input" placeholder="only if you'd like a response">
+                            <p
+                                style="font-size: var(--font-size-xs); color: var(--text-muted); margin-top: var(--space-xs);">
+                                🔒 Your email will only be used to respond to you
+                            </p>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <!-- Quick Links -->
+                    <div class="card" style="padding: var(--space-lg); margin-bottom: var(--space-lg);">
+                        <h4 style="margin-bottom: var(--space-md);">🔗 Quick Links</h4>
+                        <div style="display: flex; flex-direction: column; gap: var(--space-sm);">
+                            <a href="about.html" class="card-link"
+                                style="padding: var(--space-sm); background: var(--bg-glass); border-radius: var(--border-radius-sm);">
+                                📖 About SafeTeen →
+                            </a>
+                            <a href="privacy.html" class="card-link"
+                                style="padding: var(--space-sm); background: var(--bg-glass); border-radius: var(--border-radius-sm);">
+                                🔒 Privacy Policy →
+                            </a>
+                            <a href="terms.html" class="card-link"
+                                style="padding: var(--space-sm); background: var(--bg-glass); border-radius: var(--border-radius-sm);">
+                                📜 Terms of Use →
+                            </a>
+                            <a href="emergency.html" class="card-link"
+                                style="padding: var(--space-sm); background: var(--bg-glass); border-radius: var(--border-radius-sm);">
+                                🚑 Emergency Help →
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- FAQ -->
+                    <div class="card" style="padding: var(--space-lg); margin-bottom: var(--space-lg);">
+                        <h4 style="margin-bottom: var(--space-md);">❓ Common Questions</h4>
+                        <div style="display: flex; flex-direction: column; gap: var(--space-md);">
+                            <div>
+                                <h6 style="font-size: var(--font-size-sm);">Is SafeTeen really anonymous?</h6>
+                                <p class="text-muted" style="font-size: var(--font-size-sm);">Yes! We don't collect any
+                                    personal data. See our Privacy Policy.</p>
+                            </div>
+                            <div>
+                                <h6 style="font-size: var(--font-size-sm);">Can my parents see what I'm viewing?</h6>
+                                <p class="text-muted" style="font-size: var(--font-size-sm);">No. Your activity is not
+                                    tracked or shared with anyone.</p>
+                            </div>
+                            <div>
+                                <h6 style="font-size: var(--font-size-sm);">Is the chatbot giving me medical advice?
+                                </h6>
+                                <p class="text-muted" style="font-size: var(--font-size-sm);">No. It provides
+                                    educational awareness only, not diagnosis.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Partnership -->
+                    <div class="card" style="padding: var(--space-lg); border-color: var(--accent-primary);">
+                        <h4 style="margin-bottom: var(--space-md);">🤝 Partner With Us</h4>
+                        <p class="text-muted" style="font-size: var(--font-size-sm); margin-bottom: var(--space-md);">
+                            Are you a school, college, NGO, or government organization?
+                            Let's work together to bring health education to more teens.
+                        </p>
+                        <a href="institution.html" class="btn btn-outline" style="width: 100%;">
+                            Learn About Institution Mode →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Proof -->
+            <div style="text-align: center; margin-top: var(--space-xxl);">
+                <p class="text-muted" style="margin-bottom: var(--space-md);">
+                    Built with 💜 for teens across India
+                </p>
+                <div style="display: flex; justify-content: center; gap: var(--space-xl); flex-wrap: wrap;">
+                    <div>
+                        <div style="font-size: 32px;">🔒</div>
+                        <p style="font-size: var(--font-size-sm);">Privacy First</p>
+                    </div>
+                    <div>
+                        <div style="font-size: 32px;">📚</div>
+                        <p style="font-size: var(--font-size-sm);">Educational</p>
+                    </div>
+                    <div>
+                        <div style="font-size: 32px;">💜</div>
+                        <p style="font-size: var(--font-size-sm);">Judgment-Free</p>
+                    </div>
+                    <div>
+                        <div style="font-size: 32px;">🌍</div>
+                        <p style="font-size: var(--font-size-sm);">Accessible</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo">
+                        <div class="logo-icon">💜</div>
+                        <span>SafeTeen</span>
+                    </a>
+                    <p>Safe & anonymous health awareness for teens.</p>
+                </div>
+                <div>
+                    <h6 class="footer-title">Features</h6>
+                    <div class="footer-links">
+                        <a href="chatbot.html">Chatbot</a>
+                        <a href="qna.html">Q&A Forum</a>
+                        <a href="myths.html">Myth vs Fact</a>
+                    </div>
+                </div>
+                <div>
+                    <h6 class="footer-title">Resources</h6>
+                    <div class="footer-links">
+                        <a href="emergency.html">Emergency Help</a>
+                        <a href="institution.html">For Institutions</a>
+                    </div>
+                </div>
+                <div>
+                    <h6 class="footer-title">Legal</h6>
+                    <div class="footer-links">
+                        <a href="privacy.html">Privacy Policy</a>
+                        <a href="terms.html">Terms of Use</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 SafeTeen. Created for educational purposes.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

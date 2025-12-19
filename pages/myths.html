@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SafeTeen Myth vs Fact - Bust common health myths with science">
+    <title>Myth vs Fact - SafeTeen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">💜</div>
+                <span>SafeTeen</span>
+            </a>
+            <div class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Myth vs Fact Section -->
+    <section class="section" style="padding-top: 100px;">
+        <div class="container">
+            <!-- Header -->
+            <div style="text-align: center; margin-bottom: var(--space-xl);">
+                <a href="dashboard.html" class="btn btn-sm btn-secondary" style="margin-bottom: var(--space-sm);">← Back
+                    to Dashboard</a>
+                <h1>Myth <span style="color: var(--accent-red);">❌</span> vs Fact <span
+                        style="color: var(--accent-green);">✅</span></h1>
+                <p class="text-muted">Hover over the cards to reveal the truth. Click on mobile devices.</p>
+            </div>
+
+            <!-- Category Tabs -->
+            <div class="tabs" style="max-width: 600px; margin: 0 auto var(--space-xl); justify-content: center;">
+                <div class="tab active" data-category="all">All</div>
+                <div class="tab" data-category="puberty">Puberty</div>
+                <div class="tab" data-category="hygiene">Hygiene</div>
+                <div class="tab" data-category="mental">Mental Health</div>
+            </div>
+
+            <!-- Myth Cards Grid -->
+            <div class="features-grid">
+                <!-- Card 1 -->
+                <div class="myth-fact-card" data-category="puberty">
+                    <div class="myth-fact-inner">
+                        <div class="myth-fact-front">
+                            <div class="myth-icon">❌</div>
+                            <h4>MYTH</h4>
+                            <p>"Periods are dirty and unclean"</p>
+                            <p
+                                style="font-size: var(--font-size-sm); color: var(--text-muted); margin-top: var(--space-sm);">
+                                Hover to see the fact →</p>
+                        </div>
+                        <div class="myth-fact-back">
+                            <div class="fact-icon">✅</div>
+                            <h4>FACT</h4>
+                            <p>"Periods are a natural biological process. Menstrual blood is a mix of blood and tissue
+                                that the body no longer needs."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="myth-fact-card" data-category="puberty">
+                    <div class="myth-fact-inner">
+                        <div class="myth-fact-front">
+                            <div class="myth-icon">❌</div>
+                            <h4>MYTH</h4>
+                            <p>"Everyone goes through puberty at the same age"</p>
+                            <p
+                                style="font-size: var(--font-size-sm); color: var(--text-muted); margin-top: var(--space-sm);">
+                                Hover to see the fact →</p>
+                        </div>
+                        <div class="myth-fact-back">
+                            <div class="fact-icon">✅</div>
+                            <h4>FACT</h4>
+                            <p>"Puberty can start anywhere from ages 8-16. Everyone's body has its own timeline, and
+                                that's completely normal!"</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="myth-fact-card" data-category="hygiene">
+                    <div class="myth-fact-inner">
+                        <div class="myth-fact-front">
+                            <div class="myth-icon">❌</div>
+                            <h4>MYTH</h4>
+                            <p>"Acne is caused by eating oily food"</p>
+                            <p
+                                style="font-size: var(--font-size-sm); color: var(--text-muted); margin-top: var(--space-sm);">
+                                Hover to see the fact →</p>
+                        </div>
+                        <div class="myth-fact-back">
+                            <div class="fact-icon">✅</div>
+                            <h4>FACT</h4>
+                            <p>"Acne is primarily caused by hormonal changes during puberty. While diet can play a small
+                                role, it's not the main cause."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="myth-fact-card" data-category="mental">
+                    <div class="myth-fact-inner">
+                        <div class="myth-fact-front">
+                            <div class="myth-icon">❌</div>
+                            <h4>MYTH</h4>
+                            <p>"Mood swings mean something is wrong with you"</p>
+                            <p
+                                style="font-size: var(--font-size-sm); color: var(--text-muted); margin-top: var(--space-sm);">
+                                Hover to see the fact →</p>
+                        </div>
+                        <div class="myth-fact-back">
+                            <div class="fact-icon">✅</div>
+                            <h4>FACT</h4>
+                            <p>"Mood swings during puberty are completely normal. Hormonal changes affect emotions, and
+                                this is temporary."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="myth-fact-card" data-category="puberty">
+                    <div class="myth-fact-inner">
+                        <div class="myth-fact-front">
+                            <div class="myth-icon">❌</div>
+                            <h4>MYTH</h4>
+                            <p>"Voice cracking is embarrassing and unusual"</p>
+                            <p
+                                style="font-size: var(--font-size-sm); color: var(--text-muted); margin-top: var(--space-sm);">
+                                Hover to see the fact →</p>
+                        </div>
+                        <div class="myth-fact-back">
+                            <div class="fact-icon">✅</div>
+                            <h4>FACT</h4>
+                            <p>"Voice changes are a normal part of puberty. The voice box grows larger, causing
+                                temporary voice cracking."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="myth-fact-card" data-category="hygiene">
+                    <div class="myth-fact-inner">
+                        <div class="myth-fact-front">
+                            <div class="myth-icon">❌</div>
+                            <h4>MYTH</h4>
+                            <p>"You need to wash your hair every day"</p>
+                            <p
+                                style="font-size: var(--font-size-sm); color: var(--text-muted); margin-top: var(--space-sm);">
+                                Hover to see the fact →</p>
+                        </div>
+                        <div class="myth-fact-back">
+                            <div class="fact-icon">✅</div>
+                            <h4>FACT</h4>
+                            <p>"Washing hair 2-3 times per week is usually enough. Over-washing can strip natural oils
+                                and damage hair."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="myth-fact-card" data-category="mental">
+                    <div class="myth-fact-inner">
+                        <div class="myth-fact-front">
+                            <div class="myth-icon">❌</div>
+                            <h4>MYTH</h4>
+                            <p>"Asking for help is a sign of weakness"</p>
+                            <p
+                                style="font-size: var(--font-size-sm); color: var(--text-muted); margin-top: var(--space-sm);">
+                                Hover to see the fact →</p>
+                        </div>
+                        <div class="myth-fact-back">
+                            <div class="fact-icon">✅</div>
+                            <h4>FACT</h4>
+                            <p>"Asking for help is a sign of strength and self-awareness. Everyone needs support
+                                sometimes!"</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="myth-fact-card" data-category="puberty">
+                    <div class="myth-fact-inner">
+                        <div class="myth-fact-front">
+                            <div class="myth-icon">❌</div>
+                            <h4>MYTH</h4>
+                            <p>"Growing pains aren't real"</p>
+                            <p
+                                style="font-size: var(--font-size-sm); color: var(--text-muted); margin-top: var(--space-sm);">
+                                Hover to see the fact →</p>
+                        </div>
+                        <div class="myth-fact-back">
+                            <div class="fact-icon">✅</div>
+                            <h4>FACT</h4>
+                            <p>"Growing pains are real! They're muscle aches that often occur in the legs during growth
+                                periods."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 9 -->
+                <div class="myth-fact-card" data-category="mental">
+                    <div class="myth-fact-inner">
+                        <div class="myth-fact-front">
+                            <div class="myth-icon">❌</div>
+                            <h4>MYTH</h4>
+                            <p>"Teens don't need much sleep"</p>
+                            <p
+                                style="font-size: var(--font-size-sm); color: var(--text-muted); margin-top: var(--space-sm);">
+                                Hover to see the fact →</p>
+                        </div>
+                        <div class="myth-fact-back">
+                            <div class="fact-icon">✅</div>
+                            <h4>FACT</h4>
+                            <p>"Teens actually need 8-10 hours of sleep per night! Sleep is crucial for growth,
+                                learning, and emotional health."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Impact Statement -->
+            <div class="card"
+                style="text-align: center; margin-top: var(--space-xxl); max-width: 700px; margin-left: auto; margin-right: auto;">
+                <h4 style="color: var(--accent-green);">🌟 Knowledge is Power</h4>
+                <p class="text-muted">
+                    Every myth busted is a step towards better health understanding.
+                    Share these facts with friends and family to spread awareness!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none; margin-top: 0; padding-top: 0;">
+                <p>© 2024 SafeTeen. For educational purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // Tab filtering
+        document.querySelectorAll('.tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+
+                const category = tab.dataset.category;
+                document.querySelectorAll('.myth-fact-card').forEach(card => {
+                    if (category === 'all' || card.dataset.category === category) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
